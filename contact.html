@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Fyndra | Andheri East, Mumbai</title>
+  <meta name="description" content="Get in touch with Fyndra — Finance, Accounting & CA Support by Belvo Ventures Group. Visit our office at Resource Workspace, HMG House, MIDC Central Road, Andheri East, Mumbai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body data-particles="page">
+
+  <canvas id="particle-canvas"></canvas>
+  <div class="page-veil"></div>
+  <div class="scroll-progress"></div>
+
+  <div class="page-transition" aria-hidden="true">
+    <div class="panel"></div><div class="panel"></div><div class="panel"></div><div class="panel"></div><div class="panel"></div>
+    <div class="t-logo"><img src="assets/logo.png" alt=""></div>
+  </div>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"><span class="cursor-label"></span></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" data-cursor="Home">
+        <img class="brand-full" src="assets/logo-horizontal.png" alt="Fyndra logo">
+        <span class="brand-tag">Finance · Accounting · CA Support</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://belvo.buzz" target="_blank" rel="noopener" aria-label="Telegram" data-cursor="Telegram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 4.5 2.5 12l5.5 2 2 6.5 3.5-4.5 5 3.5z"/><path d="m8 14 11-9"/></svg>
+        </a>
+        <a class="icon-btn" href="https://belvo.buzz" target="_blank" rel="noopener" aria-label="LinkedIn" data-cursor="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17"/></svg>
+        </a>
+        <div class="lang-select">
+          <button class="lang-btn"><span class="lang-cur">EN</span>
+            <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m1 1.5 5 5 5-5"/></svg>
+          </button>
+          <div class="lang-menu">
+            <button data-lang="EN" class="active">English <span>✓</span></button>
+            <button data-lang="HI">हिन्दी <span></span></button>
+            <button data-lang="MR">मराठी <span></span></button>
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="Talk">Get Started</a>
+        <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop"></div>
+  <nav class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:18px">Get Started</a>
+  </nav>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb" data-reveal><a href="index.html">Home</a><span class="sep">/</span><span>Contact Us</span></div>
+        <div class="kicker" data-reveal data-reveal-delay="60">Contact Us</div>
+        <h1 class="h-display" data-reveal data-reveal-delay="120">Let's talk about your <span class="grad-text">finances.</span></h1>
+        <p class="lead" data-reveal data-reveal-delay="180">
+          Questions about services, pricing or onboarding? Send us a message or visit our Mumbai office —
+          our team will get back to you promptly.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT GRID -->
+    <section class="section" style="padding-top:30px">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- FORM -->
+          <div class="contact-form-card" data-reveal>
+            <h2 class="h-card" style="font-size:1.6rem;margin-bottom:8px">Send us a message</h2>
+            <p class="muted" style="margin-bottom:28px;font-size:14px">Fill in the details and our team will reach out within one business day.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Full Name *</label>
+                  <input type="text" id="cf-name" placeholder="Your name" required>
+                  <div class="form-error-msg">Please enter your name.</div>
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email *</label>
+                  <input type="email" id="cf-email" placeholder="you@company.com" required>
+                  <div class="form-error-msg">Please enter a valid email address.</div>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-phone">Phone</label>
+                  <input type="tel" id="cf-phone" placeholder="+91 00000 00000">
+                  <div class="form-error-msg">Please check the phone number.</div>
+                </div>
+                <div class="form-group">
+                  <label for="cf-service">Service Interested In</label>
+                  <select id="cf-service">
+                    <option value="">Select a service</option>
+                    <option>A. Accounting &amp; Bookkeeping</option>
+                    <option>B. Taxation &amp; Compliance</option>
+                    <option>C. Business &amp; Company Setup</option>
+                    <option>D. Financial Planning &amp; Advisory</option>
+                    <option>E. Payroll &amp; Business Finance</option>
+                    <option>F. Audit &amp; Compliance Support</option>
+                    <option>G. Personal Finance Support</option>
+                    <option>Multiple / Not sure yet</option>
+                  </select>
+                  <div class="form-error-msg">Please select a service.</div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-message">Message *</label>
+                <textarea id="cf-message" placeholder="Tell us about your business and requirements…" required></textarea>
+                <div class="form-error-msg">Please write a short message.</div>
+              </div>
+              <button type="submit" class="btn btn-primary magnetic" data-cursor="Send" style="width:100%">Send Message →</button>
+            </form>
+
+            <div class="form-success" id="form-success">
+              <div class="ok-ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m4 12 6 6L20 6"/></svg></div>
+              <h3 class="h-card" style="font-size:1.4rem">Message sent. Thank you!</h3>
+              <p class="muted" style="max-width:360px;margin:10px auto 0">Our team will review your requirement and get back to you within one business day.</p>
+            </div>
+          </div>
+
+          <!-- SIDE INFO -->
+          <div class="contact-side">
+            <div class="contact-info-card" data-reveal="right">
+              <div class="c-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </div>
+              <div>
+                <h4>Office Address</h4>
+                <p>
+                  Resource Workspace, HMG House,<br>
+                  Plot Number 33, MIDC Central Road,<br>
+                  Chakala Industrial Area, MIDC,<br>
+                  Andheri East, Mumbai, Maharashtra
+                </p>
+              </div>
+            </div>
+            <div class="contact-info-card" data-reveal="right" data-reveal-delay="80">
+              <div class="c-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+              </div>
+              <div>
+                <h4>Belvo Ventures Group</h4>
+                <p>Fyndra is the dedicated Finance, Accounting &amp; CA Support vertical of Belvo Ventures Group.<br>
+                   <a href="https://belvo.buzz" target="_blank" rel="noopener">belvo.buzz ↗</a></p>
+              </div>
+            </div>
+            <div class="contact-info-card" data-reveal="right" data-reveal-delay="160">
+              <div class="c-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              </div>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Monday – Saturday · 10:00 AM – 7:00 PM IST<br>Sunday · Closed<br>Consultations by appointment</p>
+              </div>
+            </div>
+            <div class="map-embed" data-reveal="right" data-reveal-delay="220">
+              <div class="map-grid"></div>
+              <div class="map-pin">
+                <div class="pin-dot"></div>
+                <div class="map-label">HMG House · Andheri East, Mumbai</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFICE GALLERY -->
+    <section class="section" style="padding-top:40px">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <div class="kicker">Our Office</div>
+          <h2 class="h-section">Where the <span class="grad-text">finance magic</span> happens</h2>
+          <p class="lead">Resource Workspace, HMG House — MIDC Central Road, Andheri East, Mumbai.</p>
+        </div>
+        <div class="office-gallery">
+          <div class="office-photo" data-reveal data-cursor="View">
+            <img src="assets/img/office-1.jpg" alt="Fyndra office — open workspace">
+            <span class="ph-label">Workspace</span>
+          </div>
+          <div class="office-photo" data-reveal data-reveal-delay="90" data-cursor="View">
+            <img src="assets/img/office-2.jpg" alt="Fyndra office — meeting room">
+            <span class="ph-label">Meeting Room</span>
+          </div>
+          <div class="office-photo" data-reveal data-reveal-delay="180" data-cursor="View">
+            <img src="assets/img/office-3.jpg" alt="Fyndra office — collaboration lounge">
+            <span class="ph-label">Collaboration Lounge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-inner" data-reveal>
+          <div class="kicker" style="margin:0 auto 18px">We reply within one business day</div>
+          <h2 class="h-section">Prefer email? <span class="grad-text">We've got you.</span></h2>
+          <p class="lead">Use the form above and mention the service you need — accounting, taxation, company setup, payroll, audit support or personal finance.</p>
+          <div class="cta-actions">
+            <a href="services.html" class="btn btn-ghost magnetic" data-cursor="Browse">Review Services First</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand" data-reveal>
+          <img class="footer-logo" src="assets/logo-horizontal.png" alt="Fyndra">
+          <p>Fyndra — the dedicated Finance, Accounting &amp; CA Support vertical of Belvo Ventures Group.
+             <em style="color:var(--muted-2)">Finance Simplified. Businesses Empowered.</em></p>
+          <div class="footer-socials">
+            <a class="icon-btn" href="https://belvo.buzz" target="_blank" rel="noopener" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21.5 4.5 2.5 12l5.5 2 2 6.5 3.5-4.5 5 3.5z"/><path d="m8 14 11-9"/></svg>
+            </a>
+            <a class="icon-btn" href="https://belvo.buzz" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17"/></svg>
+            </a>
+            <a class="icon-btn" href="https://belvo.buzz" target="_blank" rel="noopener" aria-label="Website">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col" data-reveal data-reveal-delay="80">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#svc-a">Accounting &amp; Bookkeeping</a></li>
+            <li><a href="services.html#svc-b">Taxation &amp; Compliance</a></li>
+            <li><a href="services.html#svc-c">Business &amp; Company Setup</a></li>
+            <li><a href="services.html#svc-d">Financial Planning &amp; Advisory</a></li>
+            <li><a href="services.html#svc-e">Payroll &amp; Business Finance</a></li>
+            <li><a href="services.html#svc-f">Audit &amp; Compliance Support</a></li>
+            <li><a href="services.html#svc-g">Personal Finance Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col" data-reveal data-reveal-delay="160">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Fyndra</a></li>
+            <li><a href="about.html#audience">Who We Serve</a></li>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+          </ul>
+        </div>
+        <div class="footer-col" data-reveal data-reveal-delay="240">
+          <h4>Office</h4>
+          <div class="footer-address">
+            <span class="pin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <span>
+              Resource Workspace, HMG House,<br>
+              Plot Number 33, MIDC Central Road,<br>
+              Chakala Industrial Area, MIDC,<br>
+              Andheri East, Mumbai, Maharashtra
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span data-year>2026</span> Fyndra · Belvo Ventures Group. All rights reserved.</div>
+        <div class="legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="#" data-open-cookie>Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- lightbox -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="Office photo">
+  </div>
+
+  <div class="cookie-modal">
+    <h4>🍪 Cookie Settings</h4>
+    <p>We use essential cookies to make Fyndra work and optional analytics cookies to improve your experience. You can change this choice anytime.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" data-cookie="all">Accept All</button>
+      <button class="btn btn-ghost btn-sm" data-cookie="essential">Essential Only</button>
+    </div>
+  </div>
+
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
