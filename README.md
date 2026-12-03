@@ -45,7 +45,6 @@ python3 -m http.server 8000
 - `assets/logo-horizontal.png` — horizontal lockup (nav/footer, shown on white chip)
 - `assets/logo-mark.png` / `assets/favicon.png` — wing mark
 - `assets/logo-source.png` — original provided logo
-  ## working link of the website :-
-  fyndra-website-six.vercel.app
+
 
 © Fyndra · Belvo Ventures Group
