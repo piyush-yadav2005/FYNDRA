@@ -3,6 +3,8 @@
 Marketing website for **Fyndra**, the dedicated Finance, Accounting & CA Support vertical of
 **Belvo Ventures Group** (FinTech · Financial Consulting · Accounting & Taxation Support).
 
+**Live website:** [https://fyndra-website-six.vercel.app](https://fyndra-website-six.vercel.app)
+
 > Positioning: not simply a tax-filing service — an outsourced finance and financial
 > operations partner for startups, SMEs, freelancers, agencies, e-commerce businesses,
 > individuals and established companies.
@@ -45,5 +47,6 @@ python3 -m http.server 8000
 - `assets/logo-horizontal.png` — horizontal lockup (nav/footer, shown on white chip)
 - `assets/logo-mark.png` / `assets/favicon.png` — wing mark
 - `assets/logo-source.png` — original provided logo
+
 
 © Fyndra · Belvo Ventures Group
